@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faizan Kashif | Resume</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Segoe UI',Arial,sans-serif;background:#f3f5f9;color:#1f2937;line-height:1.6}
+  header{background:linear-gradient(135deg,#1e3a8a,#2563eb);color:#fff;text-align:center;padding:60px 20px}
+  header h1{font-size:2.6rem}
+  header p{margin-top:6px;font-size:1.1rem;opacity:.95}
+  .id{display:inline-block;margin-top:14px;background:rgba(255,255,255,.18);padding:6px 16px;border-radius:20px;font-weight:600}
+  nav{background:#fff;position:sticky;top:0;box-shadow:0 2px 6px rgba(0,0,0,.08);text-align:center;padding:12px}
+  nav a{color:#1e3a8a;text-decoration:none;margin:0 14px;font-weight:600}
+  nav a:hover{color:#2563eb}
+  main{max-width:900px;margin:30px auto;padding:0 18px}
+  section{background:#fff;border-radius:12px;padding:26px 30px;margin-bottom:22px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+  h2{color:#1e3a8a;border-bottom:3px solid #2563eb;display:inline-block;margin-bottom:14px;padding-bottom:2px}
+  .skills span{display:inline-block;background:#e0e7ff;color:#1e3a8a;padding:6px 14px;border-radius:16px;margin:4px 6px 4px 0;font-weight:600;font-size:.92rem}
+  .item{margin-bottom:14px}
+  .item h3{font-size:1.05rem}
+  .item small{color:#6b7280}
+  ul{padding-left:20px}
+  a{color:#2563eb}
+  footer{text-align:center;color:#6b7280;padding:20px;font-size:.9rem}
+  #topBtn{position:fixed;bottom:20px;right:20px;background:#2563eb;color:#fff;border:none;border-radius:50%;width:44px;height:44px;font-size:1.2rem;cursor:pointer;display:none}
+</style>
+</head>
+<body>
+<header>
+  <h1>Faizan Kashif</h1>
+  <p>BS Computer Science Student | Aspiring AI/ML Engineer</p>
+  <div class="id">Student ID: F2023266558</div>
+</header>
+
+<nav>
+  <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a>
+  <a href="#projects">Projects</a><a href="#contact">Contact</a>
+</nav>
+
+<main>
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a Computer Science student at the University of Management and Technology, Lahore, focused on building a career in Artificial Intelligence and Machine Learning. Alongside my studies I run my own cards business, which has taught me practical skills in operations, customer handling and entrepreneurship. I am looking to enter the tech industry through internships and hands-on projects.</p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="item">
+      <h3>BS Computer Science</h3>
+      <small>University of Management and Technology (UMT), Lahore | 2023 – Present</small>
+      <p>Relevant areas: Cloud Computing, Programming, Data Structures, AI/ML fundamentals.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>Python</span><span>Machine Learning</span><span>Computer Vision</span>
+      <span>HTML / CSS / JavaScript</span><span>Git &amp; GitHub</span>
+      <span>AWS EC2</span><span>Apache Web Server</span><span>Linux Basics</span>
+      <span>Business Management</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="item">
+      <h3>AutoInspect AI – Final Year Project</h3>
+      <small>Team project, UMT</small>
+      <p>AI system that detects vehicle damage from images, estimates repair cost and recommends suitable workshops.</p>
+    </div>
+    <div class="item">
+      <h3>AI / IT Internship – Sabroso</h3>
+      <small>Frozen food brand, Pakistan</small>
+      <p>Analysed the business for AI integration opportunities and worked on a customer ordering chatbot concept.</p>
+    </div>
+    <div class="item">
+      <h3>Cards Business</h3>
+      <p>Self-run business managing products, orders and customers alongside university.</p>
+    </div>
+    <div class="item">
+      <h3>Cloud Deployment – This Resume</h3>
+      <p>Hosted on AWS EC2 with Apache and on GitHub Pages, version-controlled with Git.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <ul>
+      <li>Email: <a href="mailto:YOUR_EMAIL@example.com">faiznkashif3012@gmail.com</a></li>
+      <li>Phone: +92 300 4817579</li>
+      <li>Location: Lahore, Pakistan</li>
+      <li>GitHub: <a href="https://github.com/Faizan-Kashif6" target="_blank">github.com/Faizan-Kashif6</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer>&copy; <span id="yr"></span> Faizan | F2023266558</footer>
+<button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">&uarr;</button>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const b = document.getElementById('topBtn');
+  window.addEventListener('scroll', () => { b.style.display = window.scrollY > 300 ? 'block' : 'none'; });
+</script>
+</body>
+</html>
